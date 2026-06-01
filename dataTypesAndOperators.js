@@ -11,9 +11,11 @@
 // console.log('1' + 1); // 11
 // console.log('1' + '1'); // 11
 // console.log(1 + 1); //2
+//console.log('a' * 1); // NAN
+//console.log('a'+1); // a1
 
 // Ques convert '123' into number i.e. 123
-console.log('123' * 1); //123
+// console.log('123' * 1); //123
 
 // 2. STRINGS
 
